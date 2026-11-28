@@ -11,8 +11,10 @@ rejected*/
 data/raw/*
 !data/raw/README.md
 data/database/
-data/processed/
+data/processed/*
+!data/processed/loans.parquet
 models/*.joblib
+!models/best_model.joblib
 reports/metrics/test_predictions.parquet
 *.building.db
 .pipeline.lock
