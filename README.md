@@ -5,12 +5,19 @@
 ### End-to-End Credit Risk Modeling, SQL Cohort Analytics, Explainability & Streamlit Intelligence Platform
 
 <p>
+  <a href="https://loan-default-risk-predictions.streamlit.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-Streamlit_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+  </a>
   <img src="https://img.shields.io/badge/Python-3.12%E2%80%933.14-193755?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/scikit--learn-1.9.1-087f78?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
   <img src="https://img.shields.io/badge/Streamlit-8_Pages-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQLite_%2B_Parquet-Data_Pipeline-193755?style=for-the-badge&logo=sqlite&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pytest-25_Passing-15803d?style=for-the-badge&logo=pytest&logoColor=white"/>
   <img src="https://img.shields.io/badge/License-MIT-ad622d?style=for-the-badge"/>
+</p>
+
+<p>
+  👉 <a href="https://loan-default-risk-predictions.streamlit.app/"><strong>Launch Live Interactive Dashboard on Streamlit Cloud</strong></a>
 </p>
 
 <p>
@@ -123,7 +130,7 @@ flowchart TD
 
 ## 🖥️ 8-Page Streamlit Workspace (`dashboard/app.py`)
 
-Launch the interactive **CreditRisk AI** dashboard (`streamlit` + `plotly`) to explore:
+Explore the live deployed workspace at **[loan-default-risk-predictions.streamlit.app](https://loan-default-risk-predictions.streamlit.app/)** or run locally (`streamlit run dashboard/app.py`):
 
 1. **Executive overview** — Cohort volume, repayment split, total principal exposure, and defaulted principal KPIs across 6 portfolio filters.
 2. **Exploratory data analysis** — Interactive comparisons across FICO bands, income, DTI, credit utilization, loan amount, grade, purpose, employment length, and home ownership.
