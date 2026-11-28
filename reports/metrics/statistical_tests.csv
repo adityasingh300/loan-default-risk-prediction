@@ -1,0 +1,11 @@
+field,test,n,statistic,p_value,effect,effect_unit,small_expected_cells
+fico_score,Mann–Whitney U,25162,33276163.5,1.0341338696662841e-94,-0.2061905975055075,rank-biserial (default minus paid),
+dti,Mann–Whitney U,25162,47137038.0,1.5161976922020938e-35,0.1244632804541963,rank-biserial (default minus paid),
+annual_inc,Mann–Whitney U,25162,37376420.5,2.3057802073192473e-27,-0.10837816311102388,rank-biserial (default minus paid),
+loan_amnt,Mann–Whitney U,25162,46151357.5,5.667648851587092e-24,0.10094967893112794,rank-biserial (default minus paid),
+revol_util,Mann–Whitney U,25138,47381964.0,2.0742185091121496e-40,0.1332194707830916,rank-biserial (default minus paid),
+credit_history_years,Mann–Whitney U,25162,39677744.5,8.951418935923506e-08,-0.05347962802640582,rank-biserial (default minus paid),
+grade,Pearson chi-square,25162,1132.991816140426,1.5165262288440752e-241,0.21219776602515336,Cramér's V,0.0
+purpose,Pearson chi-square,25162,138.3826074517117,4.436744979102988e-23,0.07415973610667369,Cramér's V,1.0
+home_ownership,Pearson chi-square,25162,34.20103020646,6.776907956652416e-07,0.036867782357799014,Cramér's V,2.0
+term_months,Pearson chi-square,25162,549.1011320132426,1.9748345741845404e-121,0.14772486117193723,Cramér's V,0.0

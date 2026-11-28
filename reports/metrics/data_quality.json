@@ -1,0 +1,43 @@
+{
+  "mode": "fast",
+  "accepted_file": "accepted_2007_to_2018Q4.csv",
+  "rejected_file": "rejected_2007_to_2018Q4.csv",
+  "accepted_columns": 151,
+  "rejected_columns": [
+    "Amount Requested",
+    "Application Date",
+    "Loan Title",
+    "Risk_Score",
+    "Debt-To-Income Ratio",
+    "Zip Code",
+    "State",
+    "Employment Length",
+    "Policy Code"
+  ],
+  "scanned_rows": 2260701,
+  "valid_accepted_ids": 2260668,
+  "invalid_id_rows": 33,
+  "selected": 361551,
+  "duplicate_ids_removed": 0,
+  "sample_fraction": 0.16,
+  "cohort_rows": 36329,
+  "maturity_cutoff": "2013-12",
+  "rejected_rows": 27648741,
+  "full_status_counts": {
+    "Fully Paid": 1076751,
+    "Charged Off": 268559,
+    "Current": 878317,
+    "Late (31-120 days)": 21467,
+    "In Grace Period": 8436,
+    "Late (16-30 days)": 4349,
+    "Default": 40,
+    "Does not meet the credit policy. Status:Fully Paid": 1988,
+    "Does not meet the credit policy. Status:Charged Off": 761
+  },
+  "excluded_after_sampling": 325222,
+  "snapshot_reference": "2018-12",
+  "retained": 361551,
+  "earliest": "2007-06",
+  "latest": "2018-12",
+  "other_status": 146045
+}

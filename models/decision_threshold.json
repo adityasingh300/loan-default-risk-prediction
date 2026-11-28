@@ -1,0 +1,6 @@
+{
+  "threshold": 0.19,
+  "selected_on": "validation",
+  "fn_cost": 5,
+  "fp_cost": 1
+}

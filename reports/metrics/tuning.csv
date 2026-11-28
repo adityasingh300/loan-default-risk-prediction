@@ -1,0 +1,8 @@
+model,parameters,mean_cv_ap,rank,chosen
+Logistic regression,"{'classifier__C': 0.1, 'classifier__class_weight': None}",0.25854840357850783,3,False
+Logistic regression,"{'classifier__C': 0.1, 'classifier__class_weight': 'balanced'}",0.25872592876009926,2,False
+Logistic regression,"{'classifier__C': 1.0, 'classifier__class_weight': None}",0.25714856585938695,5,False
+Logistic regression,"{'classifier__C': 1.0, 'classifier__class_weight': 'balanced'}",0.25792135418884354,4,False
+Logistic regression,"{'classifier__C': 0.15, 'classifier__class_weight': None, 'classifier__l1_ratio': 1.0, 'classifier__solver': 'liblinear'}",0.26002838891295815,1,True
+Random forest,"{'classifier__class_weight': None, 'classifier__max_depth': 10, 'classifier__max_features': 'sqrt', 'classifier__min_samples_leaf': 12, 'classifier__min_samples_split': 24, 'classifier__n_estimators': 75}",0.25262205269825366,1,True
+Random forest,"{'classifier__class_weight': 'balanced_subsample', 'classifier__max_depth': 14, 'classifier__max_features': 0.6, 'classifier__min_samples_leaf': 18, 'classifier__min_samples_split': 40, 'classifier__n_estimators': 90}",0.2472305345964827,2,False

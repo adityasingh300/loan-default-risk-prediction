@@ -1,0 +1,36 @@
+field,definition,dtype,missing,missing_pct,distinct
+id,Loan identifier for deduplication and audit,str,0,0.0,36329
+loan_amnt,Requested loan ($),float64,0,0.0,987
+term,Contractual duration as received,str,0,0.0,2
+int_rate,Annual interest rate in percentage points,float64,0,0.0,399
+installment,Contractual monthly payment in USD,float64,0,0.0,14518
+grade,Lender-assigned grade,str,0,0.0,7
+sub_grade,Lender-assigned subgrade,str,0,0.0,35
+emp_length,Employment duration as received,str,1476,4.062869883564095,11
+home_ownership,Housing tenure,str,0,0.0,5
+annual_inc,Annual income ($),float64,0,0.0,4348
+issue_d,Origination month (YYYY-MM),str,0,0.0,77
+loan_status,Historical servicing status,str,0,0.0,2
+purpose,Loan purpose,str,0,0.0,14
+dti,Debt-to-income (%),float64,0,0.0,3443
+delinq_2yrs,Delinquencies in two years,float64,0,0.0,15
+earliest_cr_line,Month of earliest recorded credit line,str,0,0.0,558
+fico_range_low,Lower origination FICO bound,float64,0,0.0,38
+fico_range_high,Upper origination FICO bound,float64,0,0.0,38
+open_acc,Open credit accounts,float64,0,0.0,45
+revol_util,Revolving utilization (%),float64,29,0.07982603429766853,1038
+total_acc,Total credit accounts,float64,0,0.0,70
+pub_rec_bankruptcies,Public bankruptcies,float64,97,0.2670043216163396,6
+term_months,Contractual duration in months,float64,0,0.0,2
+emp_years,"Employment (years, 10 = 10+)",float64,1476,4.062869883564095,11
+fico_score,FICO midpoint,float64,0,0.0,38
+credit_history_years,Credit history (years),float64,0,0.0,547
+loan_default,"1 = Charged Off, 0 = Fully Paid",int64,0,0.0,2
+fico_band,"Left-inclusive bands of fico_score: <660, 660–679, 680–699, 700–719, 720–749, 750+",str,0,0.0,5
+income_band,"Left-inclusive bands of annual_inc: <40k, 40–60k, 60–80k, 80–100k, 100–150k, 150k+",str,0,0.0,6
+dti_band,"Left-inclusive bands of dti: <10, 10–20, 20–30, 30–40, 40+",str,0,0.0,4
+util_band,"Left-inclusive bands of revol_util: <25, 25–50, 50–75, 75–100, 100+",str,0,0.0,6
+amount_band,"Left-inclusive bands of loan_amnt: <5k, 5–10k, 10–20k, 20–30k, 30k+",str,0,0.0,5
+monthly_income,"Positive annual income / 12, USD",float64,0,0.0,4348
+annual_payment_to_income,Annualized installment / positive annual income,float64,0,0.0,32607
+loan_to_income,Requested amount / positive annual income,float64,0,0.0,11260

@@ -1,0 +1,158 @@
+{
+  "model": "Logistic regression",
+  "model_version": "1.0",
+  "trained_utc": "2026-11-27T21:46:03.315653+00:00",
+  "sklearn": "1.9.1",
+  "features": [
+    "loan_amnt",
+    "annual_inc",
+    "fico_score",
+    "dti",
+    "revol_util",
+    "emp_years",
+    "credit_history_years",
+    "open_acc",
+    "total_acc",
+    "delinq_2yrs",
+    "pub_rec_bankruptcies",
+    "purpose",
+    "home_ownership"
+  ],
+  "reference": {
+    "loan_amnt": 12000.0,
+    "annual_inc": 60000.0,
+    "fico_score": 697.0,
+    "dti": 15.87,
+    "revol_util": 59.5,
+    "emp_years": 6.0,
+    "credit_history_years": 13.583333333333334,
+    "open_acc": 10.0,
+    "total_acc": 22.0,
+    "delinq_2yrs": 0.0,
+    "pub_rec_bankruptcies": 0.0,
+    "purpose": "debt_consolidation",
+    "home_ownership": "MORTGAGE"
+  },
+  "categories": {
+    "purpose": [
+      "car",
+      "credit_card",
+      "debt_consolidation",
+      "educational",
+      "home_improvement",
+      "house",
+      "major_purchase",
+      "medical",
+      "moving",
+      "other",
+      "renewable_energy",
+      "small_business",
+      "vacation",
+      "wedding"
+    ],
+    "home_ownership": [
+      "MORTGAGE",
+      "NONE",
+      "OTHER",
+      "OWN",
+      "RENT"
+    ]
+  },
+  "band_upper": [
+    20,
+    40,
+    60,
+    80,
+    100
+  ],
+  "split": {
+    "train": {
+      "n": 25162,
+      "events": 3953,
+      "start": "2007-08",
+      "end": "2013-07"
+    },
+    "calibration": {
+      "n": 2067,
+      "events": 332,
+      "start": "2013-08",
+      "end": "2013-08"
+    },
+    "validation": {
+      "n": 4349,
+      "events": 657,
+      "start": "2013-09",
+      "end": "2013-10"
+    },
+    "test": {
+      "n": 4751,
+      "events": 705,
+      "start": "2013-11",
+      "end": "2013-12"
+    }
+  },
+  "data": {
+    "mode": "fast",
+    "accepted_file": "accepted_2007_to_2018Q4.csv",
+    "rejected_file": "rejected_2007_to_2018Q4.csv",
+    "accepted_columns": 151,
+    "rejected_columns": [
+      "Amount Requested",
+      "Application Date",
+      "Loan Title",
+      "Risk_Score",
+      "Debt-To-Income Ratio",
+      "Zip Code",
+      "State",
+      "Employment Length",
+      "Policy Code"
+    ],
+    "scanned_rows": 2260701,
+    "valid_accepted_ids": 2260668,
+    "invalid_id_rows": 33,
+    "selected": 361551,
+    "duplicate_ids_removed": 0,
+    "sample_fraction": 0.16,
+    "cohort_rows": 36329,
+    "maturity_cutoff": "2013-12",
+    "rejected_rows": 27648741,
+    "full_status_counts": {
+      "Fully Paid": 1076751,
+      "Charged Off": 268559,
+      "Current": 878317,
+      "Late (31-120 days)": 21467,
+      "In Grace Period": 8436,
+      "Late (16-30 days)": 4349,
+      "Default": 40,
+      "Does not meet the credit policy. Status:Fully Paid": 1988,
+      "Does not meet the credit policy. Status:Charged Off": 761
+    },
+    "excluded_after_sampling": 325222,
+    "snapshot_reference": "2018-12",
+    "retained": 361551,
+    "earliest": "2007-06",
+    "latest": "2018-12",
+    "other_status": 146045
+  },
+  "test": {
+    "n": 4751,
+    "events": 705,
+    "threshold": 0.19,
+    "accuracy": 0.6956430225215744,
+    "precision": 0.23015294974508377,
+    "recall": 0.4482269503546099,
+    "f1": 0.3041385948026949,
+    "specificity": 0.7387543252595156,
+    "balanced_accuracy": 0.5934906378070628,
+    "roc_auc": 0.6438356068334719,
+    "average_precision": 0.22533790511239485,
+    "brier": 0.12262572087035496,
+    "log_loss": 0.40470413155330354,
+    "tn": 2989,
+    "fp": 1057,
+    "fn": 389,
+    "tp": 316,
+    "cost": 3002
+  },
+  "selection": "Within 0.015 AP and 0.02 ROC-AUC of validation leaders, keep cost within 0.02 units/loan of best, then Brier within 0.005. Prefer logistic regression when eligible; otherwise minimize cost, Brier, and fit time."
+}
